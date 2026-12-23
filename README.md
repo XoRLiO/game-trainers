@@ -1,12 +1,14 @@
+<h1 align="center">XoRLiO — Game Trainers Catalog</h1>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/XoRLiO/game-trainers/main/assets/banner.svg" alt="XoRLiO Game Trainers Catalog" width="100%" />
+  <strong>Single-Player PC Releases · Build Compatibility · SHA-256 &amp; VirusTotal Verification</strong>
 </p>
 
 <p align="center">
-  <a href="https://xorlio.net/trainers/"><img src="https://img.shields.io/badge/Official%20Site-xorlio.net%2Ftrainers-d91c34?style=for-the-badge&logo=googlechrome&logoColor=white" alt="xorlio.net trainers" /></a>
-  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/Releases-7%20Games-18181f?style=for-the-badge" alt="7 Releases" /></a>
-  <a href="https://github.com/XoRLiO/game-trainers/issues"><img src="https://img.shields.io/badge/Updates%20%26%20Requests-Open%20Issue-ff424d?style=for-the-badge&logo=github&logoColor=white" alt="Open Issue" /></a>
-  <a href="https://www.patreon.com/XoRLiO"><img src="https://img.shields.io/badge/Patreon-XoRLiO-ff424d?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" /></a>
+  <a href="https://xorlio.net/trainers/"><img src="https://img.shields.io/badge/Site-xorlio.net%2Ftrainers-d91c34?style=flat-square&logo=googlechrome&logoColor=white" alt="xorlio.net trainers" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/Releases-7%20Games-18181f?style=flat-square" alt="7 Releases" /></a>
+  <a href="https://github.com/XoRLiO/game-trainers/issues"><img src="https://img.shields.io/badge/Issues-Updates%20%26%20Requests-ff424d?style=flat-square&logo=github&logoColor=white" alt="Open Issue" /></a>
+  <a href="https://www.patreon.com/XoRLiO"><img src="https://img.shields.io/badge/Patreon-XoRLiO-ff424d?style=flat-square&logo=patreon&logoColor=white" alt="Patreon" /></a>
 </p>
 
 Official **documentation & release index** for single-player PC game trainers developed by **[XoRLiO](https://xorlio.net/about/)**.

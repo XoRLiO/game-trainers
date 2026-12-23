@@ -68,7 +68,7 @@
   <text x="76" y="148" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-style="italic" font-weight="900" font-size="62" letter-spacing="-2.2" fill="url(#titleGrad)">GAME TRAINERS</text>
 
   <!-- Subtitle -->
-  <text x="76" y="192" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-size="20" font-weight="400" fill="#c9c9d8">Single-Player PC Releases · Build Compatibility · SHA-256 & VirusTotal</text>
+  <text x="76" y="192" font-family="Segoe UI, -apple-system, Arial, sans-serif" font-size="20" font-weight="400" fill="#c9c9d8">Single-Player PC Releases · Build Compatibility · SHA-256 &amp; VirusTotal</text>
 
   <g transform="translate(76, 224)">
     <rect x="0" y="0" width="166" height="40" rx="10" fill="#181216" stroke="#ff4b5e" stroke-opacity="0.34"/>
